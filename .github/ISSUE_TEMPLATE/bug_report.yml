@@ -1,0 +1,42 @@
+name: Bug report
+description: Something does not behave as the specification says
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. Please do not include security vulnerabilities here —
+        report those privately through https://www.ribose.com/security/ (see SECURITY.md).
+  - type: input
+    id: repo
+    attributes:
+      label: Repository and version
+      description: Which fleet repository and released version (or commit) shows the problem?
+      placeholder: rhoella 0.3.64 / rhoella-rs 0.3.61 / rhoella-cldr 0.2.43 …
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What did you observe? Include the exact input and output.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+      description: What should happen — and, if you know it, the rule or fixture that says so.
+    validations:
+      required: true
+  - type: textarea
+    id: reproducer
+    attributes:
+      label: Minimal reproduction
+      description: The smallest resource / message and call that shows the problem.
+      render: text
+  - type: input
+    id: runtime
+    attributes:
+      label: Runtime
+      description: Ruby / Rust / TypeScript / Python version and OS, if relevant.
