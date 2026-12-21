@@ -1,0 +1,28 @@
+name: Feature request
+description: Propose a new surface, data family or improvement
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: What are you trying to do, and what stops you today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behaviour
+      description: What should rhoella do? Cite the specification, CLDR family or upstream fixture if one applies.
+    validations:
+      required: true
+  - type: textarea
+    id: legs
+    attributes:
+      label: Scope
+      description: Which legs would this touch (reference, Rust core, TypeScript, Python, rhoella-cldr, the site)?
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Other approaches, or what the ecosystem does here.
